@@ -1,3 +1,7 @@
+// This file runs in its own mocha process (see the "test" script in package.json).
+// On Node 16, after rewire patches Module.wrapper, CommonJS modules loaded later
+// (such as @aws/lambda-invoke-store) can crash the process with SIGSEGV when they
+// call import() after a garbage collection.
 var assert = require('chai').assert;
 var chai = require('chai');
 var sinon = require('sinon');
