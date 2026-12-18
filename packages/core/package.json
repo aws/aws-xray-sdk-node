@@ -40,7 +40,7 @@
     "copy-test": "find test -name '*.json' | xargs -I % ../../scripts/cp-with-structure.sh % dist",
     "lint": "eslint .",
     "lint:fix": "eslint . --fix",
-    "test": "npm run compile && mocha --recursive ./dist/test/ -R spec && tsd && npm run test-async:run",
+    "test": "npm run compile && mocha --recursive ./dist/test/ --exclude dist/test/unit/env/aws_lambda.test.js -R spec && mocha ./dist/test/unit/env/aws_lambda.test.js -R spec && tsd && npm run test-async:run",
     "test-d": "tsd",
     "test-async": "npm run compile && npm run test-async:run",
     "clean": "rm -rf dist && rm -rf node_modules",
