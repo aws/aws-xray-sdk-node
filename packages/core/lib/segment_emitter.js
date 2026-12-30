@@ -139,7 +139,7 @@ var SegmentEmitter = {
         if (err.code === 'EMSGSIZE') {
           logger.getLogger().error(type + ' too large to send: ' + short + ' (' + message.length + ' bytes).');
         } else {
-          logger.getLogger().error('Error occured sending segment: ', err);
+          logger.getLogger().error('Error occurred sending segment: ', err);
         }
       } else {
         logger.getLogger().debug(type + ' sent: {"trace_id:"' + segment.trace_id + '","id":"' + segment.id + '"}');

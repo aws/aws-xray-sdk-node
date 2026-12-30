@@ -113,7 +113,7 @@ Subsegment.prototype.addAttribute = function addAttribute(name, data) {
 };
 
 /**
- * Adds a subsegement id to record ordering.
+ * Adds a subsegment id to record ordering.
  * @param {string} id - A subsegment id.
  */
 

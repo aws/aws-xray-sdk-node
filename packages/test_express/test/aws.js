@@ -73,7 +73,7 @@ describe('Aws', () => {
           endpoint: `http://127.0.0.1:${s3Server.address().port}`
         });
 
-        // patch the s3 client used in the folllowing tests
+        // patch the s3 client used in the following tests
         xray.captureAWSClient(s3);
 
         done();

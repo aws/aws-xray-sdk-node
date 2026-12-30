@@ -24,7 +24,7 @@ var events = require('events');
  *   so the AWS X-Ray service expects a corresponding segment from the downstream service.
  * @param {function} subsegmentCallback - a callback that is called with the subsegment, the Node.js
  *   http.ClientRequest, the Node.js http.IncomingMessage (if a response was received) and any error issued,
- *   allowing custom annotations and metadata to be added.
+ *   allowing custom annotations and metadata
  *   to be added to the subsegment.
  * @alias module:http_p.captureHTTPsGlobal
  */

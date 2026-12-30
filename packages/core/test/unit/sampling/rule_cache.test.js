@@ -138,7 +138,7 @@ describe('RuleCache', function() {
       assert.equal(rule.getName(), 'b');
     });
 
-    it('should alwasy at least match Default.', function() {
+    it('should always at least match Default.', function() {
       var rules = [rule_default, rule_1, rule_2, rule_0];
       RuleCache.loadRules(rules);
       var samplingRequest = {
