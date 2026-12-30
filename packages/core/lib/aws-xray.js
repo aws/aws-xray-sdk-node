@@ -133,7 +133,7 @@ var AWSXRay = {
 
   /**
    * @param {string} name - The name of the new subsegment.
-   * @param {function} fcn - The function conext to wrap.
+   * @param {function} fcn - The function context to wrap.
    * @param {Segment|Subsegment} [parent] - The parent for the new subsegment, for manual mode.
    * @memberof AWSXRay
    * @function
@@ -144,7 +144,7 @@ var AWSXRay = {
 
   /**
    * @param {string} name - The name of the new subsegment.
-   * @param {function} fcn - The function conext to wrap.
+   * @param {function} fcn - The function context to wrap.
    * @param {Segment|Subsegment} [parent] - The parent for the new subsegment, for manual mode.
    * @memberof AWSXRay
    * @function
@@ -155,7 +155,7 @@ var AWSXRay = {
 
   /**
    * @param {string} name - The name of the new subsegment.
-   * @param {function} fcn - The function conext to wrap.
+   * @param {function} fcn - The function context to wrap.
    * @param {Segment|Subsegment} [parent] - The parent for the new subsegment, for manual mode.
    * @memberof AWSXRay
    * @function

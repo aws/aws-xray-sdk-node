@@ -78,7 +78,7 @@ var utils = {
   /**
    * Resolves the sampling decision as determined by the values given and options set. Used by the middleware.
    * @param {object} amznTraceHeader - The object as returned by the processHeaders function.
-   * @param {Segment} segment - The string from the request.headers.host property.
+   * @param {Segment} segment - The segment used for sampling.
    * @param {http.ServerResponse|https.ServerResponse} res - The response object from the incoming call.
    * @returns {boolean}
    * @alias module:mw_utils.resolveSampling

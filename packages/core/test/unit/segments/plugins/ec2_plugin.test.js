@@ -95,7 +95,7 @@ describe('EC2Plugin', function() {
       });
     });
 
-    it('should return undefined if an error is recieved for both versions of IMDS', function(done) {
+    it('should return undefined if an error is received for both versions of IMDS', function(done) {
       revert = EC2Plugin.__set__('getToken', function(callback) {
         callback(null);
       });

@@ -98,7 +98,7 @@ var contextUtils = {
   },
 
   /**
-   * Returns the current segment or subsegment.  For use with in automatic mode only.
+   * Returns the current segment or subsegment.  For use in automatic mode only.
    * @returns {Segment|Subsegment}
    * @alias module:context_utils.getSegment
    */
@@ -122,7 +122,7 @@ var contextUtils = {
   },
 
   /**
-   * Sets the current segment or subsegment.  For use with in automatic mode only.
+   * Sets the current segment or subsegment.  For use in automatic mode only.
    * @param [Segment|Subsegment] segment - The sub/segment to set.
    * @returns {Segment|Subsegment}
    * @alias module:context_utils.setSegment

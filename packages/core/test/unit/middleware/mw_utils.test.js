@@ -336,7 +336,7 @@ describe('Middleware utils', function() {
       assert.equal(MWUtils.defaultName, defaultName);
     });
 
-    it('it should be overidden by the default name set as an environment variable', function() {
+    it('it should be overridden by the default name set as an environment variable', function() {
       process.env.AWS_XRAY_TRACING_NAME = envVarName;
       reloadMWUtils();
       MWUtils.setDefaultName(defaultName);

@@ -42,7 +42,7 @@ var utils = {
   },
 
   /**
-   * Performs a case-insensitive wildcard match against two strings. This method works with pseduo-regex chars; specifically ? and * are supported.
+   * Performs a case-insensitive wildcard match against two strings. This method works with pseudo-regex chars; specifically ? and * are supported.
    *   An asterisk (*) represents any combination of characters
    *   A question mark (?) represents any single character
    *

@@ -137,7 +137,7 @@ describe('Segment', function() {
       assert.propertyVal(segment.aws.xray, 'sdk_version', version);
     });
 
-    it('should perserve SDK data when adding a rule name', function() {
+    it('should preserve SDK data when adding a rule name', function() {
       segment.setSDKData({
         sdk_version: version
       });
